@@ -3,303 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — Brewhaha</title>
-<meta name="description" content="Privacy Policy for Brewhaha — alchemy game by Absurdox Lab. No data collection.">
+<title>Политика конфиденциальности — Brewhaha</title>
 <style>
-  :root {
-    --bg-deep: #0F0A06;
-    --bg-card: #1A130A;
-    --bg-card-light: #2A1F12;
-    --amber: #E0A848;
-    --amber-bright: #F0C064;
-    --text: #F0E8D8;
-    --text-dim: #B5A98C;
-    --border: rgba(224, 168, 72, 0.35);
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    background: radial-gradient(ellipse at top, #2A1F12 0%, var(--bg-deep) 70%);
-    color: var(--text);
-    font-family: 'Georgia', 'Times New Roman', serif;
-    line-height: 1.7;
-    min-height: 100vh;
-    padding: 40px 20px;
-  }
-  .container {
-    max-width: 760px;
-    margin: 0 auto;
-  }
-  header {
-    text-align: center;
-    padding: 30px 20px 40px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 40px;
-  }
-  h1 {
-    font-size: 42px;
-    color: var(--amber-bright);
-    letter-spacing: 2px;
-    text-shadow: 0 0 24px rgba(224, 168, 72, 0.5);
-    margin-bottom: 8px;
-  }
-  .brand {
-    color: var(--text-dim);
-    font-size: 14px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-  }
-  .effective-date {
-    color: var(--amber);
-    font-size: 13px;
-    margin-top: 14px;
-    font-style: italic;
-  }
-  .lang-switch {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    margin-bottom: 32px;
-  }
-  .lang-switch button {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    color: var(--text-dim);
-    padding: 10px 24px;
-    border-radius: 10px;
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 13px;
-    letter-spacing: 1px;
-    transition: all 0.2s ease;
-  }
-  .lang-switch button:hover {
-    border-color: var(--amber);
-    color: var(--text);
-  }
-  .lang-switch button.active {
-    background: var(--amber);
-    color: var(--bg-deep);
-    border-color: var(--amber-bright);
-    font-weight: 700;
-  }
-  section {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 28px 32px;
-    margin-bottom: 18px;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.4);
-  }
-  h2 {
-    color: var(--amber-bright);
-    font-size: 22px;
-    margin-bottom: 14px;
-    letter-spacing: 0.5px;
-  }
-  p {
-    color: var(--text);
-    margin-bottom: 12px;
-    font-size: 16px;
-  }
-  ul {
-    list-style: none;
-    padding-left: 0;
-  }
-  li {
-    padding: 6px 0 6px 26px;
-    position: relative;
-    color: var(--text);
-  }
-  li::before {
-    content: "✦";
-    position: absolute;
-    left: 4px;
-    top: 6px;
-    color: var(--amber);
-    font-size: 14px;
-  }
-  strong {
-    color: var(--amber-bright);
-    font-weight: 700;
-  }
-  a {
-    color: var(--amber-bright);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-  a:hover { color: var(--text); }
-  .lang-block { display: none; }
-  .lang-block.active { display: block; }
-  footer {
-    text-align: center;
-    color: var(--text-dim);
-    font-size: 12px;
-    padding: 30px 20px;
-    margin-top: 20px;
-    border-top: 1px solid var(--border);
-    letter-spacing: 1px;
-  }
-  @media (max-width: 600px) {
-    body { padding: 20px 12px; }
-    h1 { font-size: 32px; }
-    section { padding: 22px 20px; }
-    h2 { font-size: 19px; }
-  }
+  body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; background: #1A130A; color: #F0E8D8; line-height: 1.6; }
+  h1 { color: #F0C064; font-size: 1.6em; }
+  h2 { color: #F0C064; font-size: 1.15em; margin-top: 2em; }
+  a { color: #F0C064; }
+  hr { border: none; border-top: 1px solid #3a2f22; margin: 3em 0; }
+  .lang-label { color: #B5A98C; font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.05em; }
 </style>
 </head>
 <body>
-<div class="container">
 
-<header>
-  <h1>Brewhaha</h1>
-  <div class="brand">Absurdox Lab</div>
-  <div class="effective-date">Effective: May 5, 2026 · Действует с: 5 мая 2026</div>
-</header>
+<p class="lang-label">Русский</p>
+<h1>Политика конфиденциальности — Brewhaha</h1>
+<p><em>Дата вступления в силу: 30.07.2026</em></p>
 
-<div class="lang-switch">
-  <button class="active" onclick="switchLang('ru')" id="btn-ru">Русский</button>
-  <button onclick="switchLang('en')" id="btn-en">English</button>
-</div>
+<p>Brewhaha — это игра-алхимик, разработанная AbsurdOx Lab. Мы уважаем вашу приватность и собираем как можно меньше данных.</p>
 
-<!-- RU CONTENT -->
-<div class="lang-block active" id="lang-ru">
+<h2>1. Какие данные мы НЕ собираем</h2>
+<p>Приложение не требует регистрации и не создаёт аккаунтов. Весь игровой прогресс (монеты, репутация, открытые рецепты, достижения и т.д.) хранится исключительно локально на вашем устройстве и никогда не передаётся на наши серверы — у нас их попросту нет.</p>
 
-<section>
-  <h2>Обзор</h2>
-  <p>Brewhaha — мобильная игра, разработанная <strong>Absurdox Lab</strong>. Мы уважаем вашу конфиденциальность. Эта политика объясняет, какую информацию приложение собирает и какую не собирает.</p>
-</section>
+<h2>2. Реклама (Google AdMob)</h2>
+<p>Для показа рекламы за вознаграждение (просмотр ролика в обмен на игровой бонус) мы используем сервис Google AdMob. Для показа и оценки эффективности рекламы AdMob может собирать:</p>
+<ul>
+  <li>рекламный идентификатор устройства (Advertising ID);</li>
+  <li>приблизительное местоположение (на основе IP-адреса);</li>
+  <li>данные о взаимодействии с рекламой (показы, клики).</li>
+</ul>
+<p>Эти данные обрабатываются Google в соответствии с их собственной политикой конфиденциальности: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+<p>Вы можете ограничить персонализацию рекламы или сбросить рекламный идентификатор в настройках вашего устройства (Android: Настройки → Google → Реклама).</p>
 
-<section>
-  <h2>Какие данные мы собираем</h2>
-  <p><strong>Никаких.</strong> Brewhaha не собирает, не передаёт и не хранит никакие персональные данные на наших серверах. Игра не требует учётной записи, входа, регистрации или какой-либо идентификации.</p>
-</section>
+<h2>3. Дети</h2>
+<p>Приложение не предназначено для сбора данных о детях младше 13 лет и не запрашивает возрастную информацию.</p>
 
-<section>
-  <h2>Локальное хранилище</h2>
-  <p>Игра сохраняет ваш прогресс (монеты, репутацию, открытые рецепты, инвентарь, достижения и настройки) <strong>только на вашем собственном устройстве</strong>, используя стандартное мобильное хранилище. Эти данные:</p>
-  <ul>
-    <li>Никогда не покидают ваше устройство</li>
-    <li>Не передаются нам, разработчику, или третьим лицам</li>
-    <li>Автоматически удаляются при удалении игры</li>
-    <li>Могут быть стёрты в любой момент через <strong>Настройки → Сбросить прогресс</strong></li>
-  </ul>
-</section>
+<h2>4. Изменения политики</h2>
+<p>Мы можем обновлять эту политику при изменении функциональности приложения. Актуальная версия всегда доступна по этой ссылке.</p>
 
-<section>
-  <h2>Сторонние сервисы</h2>
-  <p>Игра <strong>не использует</strong> сторонние сервисы для аналитики, рекламы, отслеживания, отчётов о сбоях, интеграции с социальными сетями или сбора данных. В коде нет SDK, собирающих информацию о пользователях.</p>
-</section>
+<h2>5. Контакты</h2>
+<p>По вопросам, связанным с этой политикой, пишите: absurdoxlab@gmail.com</p>
 
-<section>
-  <h2>Разрешения устройства</h2>
-  <p>Игра <strong>не запрашивает</strong> никаких чувствительных разрешений:</p>
-  <ul>
-    <li>Нет доступа к геолокации</li>
-    <li>Нет доступа к камере или микрофону</li>
-    <li>Нет доступа к контактам, фотографиям или внешним файлам</li>
-    <li>Не требуется доступ в интернет для игры</li>
-  </ul>
-</section>
+<hr>
 
-<section>
-  <h2>Конфиденциальность детей</h2>
-  <p>Brewhaha подходит для всех возрастов. Мы сознательно не собираем персональные данные ни у кого, включая детей младше 13 лет. Поскольку мы вообще не собираем никаких данных, специальная обработка данных несовершеннолетних не требуется.</p>
-</section>
+<p class="lang-label">English</p>
+<h1>Privacy Policy — Brewhaha</h1>
+<p><em>Effective date: July 30, 2026</em></p>
 
-<section>
-  <h2>Международные пользователи</h2>
-  <p>Поскольку игра никуда не передаёт данные, международной передачи данных не происходит. Игру можно использовать в любой стране без ограничений на потоки данных.</p>
-</section>
+<p>Brewhaha is an alchemy game developed by AbsurdOx Lab. We respect your privacy and collect as little data as possible.</p>
 
-<section>
-  <h2>Изменения политики</h2>
-  <p>Если эта политика изменится, обновлённая версия будет опубликована на этой странице с новой датой вступления в силу. Существенные изменения будут отмечены в заметках об обновлении игры. Продолжение использования игры после изменений означает принятие обновлённой политики.</p>
-</section>
+<h2>1. What we do NOT collect</h2>
+<p>The app requires no registration and creates no accounts. All game progress (coins, reputation, discovered recipes, achievements, etc.) is stored exclusively on your device and is never sent to us — we don't run any servers to send it to.</p>
 
-<section>
-  <h2>Контакты</h2>
-  <p>Вопросы по этой политике: <a href="mailto:m1a1trs1@gmail.com">m1a1trs1@gmail.com</a></p>
-</section>
+<h2>2. Advertising (Google AdMob)</h2>
+<p>To show rewarded ads (watch a short video in exchange for an in-game bonus), we use Google AdMob. To serve and measure ads, AdMob may collect:</p>
+<ul>
+  <li>your device's advertising ID;</li>
+  <li>approximate location (derived from IP address);</li>
+  <li>ad interaction data (impressions, clicks).</li>
+</ul>
+<p>This data is processed by Google under their own privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+<p>You can limit ad personalization or reset your advertising ID in your device settings (Android: Settings → Google → Ads).</p>
 
-</div>
+<h2>3. Children</h2>
+<p>The app is not intended to collect data from children under 13 and does not request age information.</p>
 
-<!-- EN CONTENT -->
-<div class="lang-block" id="lang-en">
+<h2>4. Changes to this policy</h2>
+<p>We may update this policy as the app's functionality changes. The current version is always available at this link.</p>
 
-<section>
-  <h2>Overview</h2>
-  <p>Brewhaha is a mobile game developed by <strong>Absurdox Lab</strong>. We respect your privacy. This policy explains what information the game collects — and what it does not.</p>
-</section>
-
-<section>
-  <h2>Data we collect</h2>
-  <p><strong>None.</strong> Brewhaha does not collect, transmit, or store any personal data on our servers. The game does not require an account, login, registration, or any form of identification.</p>
-</section>
-
-<section>
-  <h2>Local storage</h2>
-  <p>The game saves your progress (coins, reputation, discovered recipes, inventory, achievements, and settings) <strong>only on your own device</strong> using standard mobile storage. This data:</p>
-  <ul>
-    <li>Never leaves your device</li>
-    <li>Is not shared with us, the developer, or any third party</li>
-    <li>Is automatically deleted when you uninstall the game</li>
-    <li>Can be erased anytime via <strong>Settings → Reset progress</strong></li>
-  </ul>
-</section>
-
-<section>
-  <h2>Third-party services</h2>
-  <p>The game does <strong>not</strong> use any third-party services for analytics, advertising, tracking, crash reporting, social network integration, or data collection. There are no SDKs that collect user information.</p>
-</section>
-
-<section>
-  <h2>Device permissions</h2>
-  <p>The game does <strong>not</strong> request any sensitive device permissions:</p>
-  <ul>
-    <li>No location access</li>
-    <li>No camera or microphone access</li>
-    <li>No access to contacts, photos, or external files</li>
-    <li>No internet permission required for gameplay</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Children's privacy</h2>
-  <p>Brewhaha is suitable for all ages. We do not knowingly collect personal information from anyone, including children under the age of 13. Because we do not collect any data at all, no special data-handling for minors is needed.</p>
-</section>
-
-<section>
-  <h2>International users</h2>
-  <p>Because the game does not transmit data anywhere, no international data transfer occurs. The game can be played in any country without restrictions on data flow.</p>
-</section>
-
-<section>
-  <h2>Changes to this policy</h2>
-  <p>If this policy ever changes, the updated version will be published on this page with a new effective date. Significant changes will be highlighted in the game's update notes. Continued use of the game after changes means acceptance of the updated policy.</p>
-</section>
-
-<section>
-  <h2>Contact</h2>
-  <p>Questions or concerns: <a href="mailto:m1a1trs1@gmail.com">m1a1trs1@gmail.com</a></p>
-</section>
-
-</div>
-
-<footer>
-  Document version 1.0 · © 2026 Absurdox Lab
-</footer>
-
-</div>
-
-<script>
-function switchLang(lang) {
-  document.querySelectorAll('.lang-block').forEach(el => el.classList.remove('active'));
-  document.getElementById('lang-' + lang).classList.add('active');
-  document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
-  document.getElementById('btn-' + lang).classList.add('active');
-  document.documentElement.lang = lang;
-}
-</script>
+<h2>5. Contact</h2>
+<p>For questions about this policy, contact: absurdoxlab@gmail.com</p>
 
 </body>
 </html>
